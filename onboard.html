@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Elevate Revenue — Onboarding</title>
+  <meta name="description" content="Request Elevate Revenue onboarding: we reply in one business day, set up a dedicated workstation, get into your practice software, and start verification and AR.">
+  <link rel="icon" type="image/png" href="assets/brand/favicon-300.png">
+  <link rel="apple-touch-icon" href="assets/brand/favicon-300.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;600;700;800&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="wordmark" href="index.html">
+        <img class="wordmark-img" src="assets/brand/elevate-revenue-wordmark.svg" width="200" height="76" alt="Elevate Revenue">
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html#services">Services</a></li>
+        <li><a href="index.html#how-it-works">How it works</a></li>
+        <li><a href="index.html#for-reps">For reps</a></li>
+        <li><a class="nav-cta" href="#request">Get started</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero onboard-hero" id="top">
+      <div class="wrap">
+        <p class="kicker">Easy setup, immediate payoff.</p>
+        <h1>Start here. We take it from the reply.</h1>
+        <p class="lede">
+          Tell us about the practice. After you submit, we follow a short path: we call you back, confirm the work, put a dedicated workstation on the office network, get into your practice software, and start verification and AR.
+        </p>
+      </div>
+    </section>
+
+    <section class="how onboard-process" aria-labelledby="path-title">
+      <div class="wrap">
+        <p class="kicker">What happens after you submit</p>
+        <h2 class="section-title" id="path-title">The onboarding path</h2>
+        <p class="section-lead">This is the whole process—not just a form. You send the request. We do the rest in this order.</p>
+
+        <aside class="need-on-site" aria-labelledby="onsite-title">
+          <h3 id="onsite-title">What we need on site</h3>
+          <p>One dedicated computer on the office network that we remote into—always available, never the front-desk machine. If you already have a spare workstation, we can use that. If not, we send a thin client: plug in power and network. Your team keeps working on their own computers.</p>
+        </aside>
+
+        <ol class="steps steps-five">
+          <li class="step">
+            <span class="step-n">Step 01</span>
+            <h3>We reply within one business day</h3>
+            <p>Email or phone—the ones you list on the request. That first reply is how we start, not a ticket queue.</p>
+          </li>
+          <li class="step">
+            <span class="step-n">Step 02</span>
+            <h3>A short kickoff</h3>
+            <p>We confirm the services you want, your practice management software, and whether you have a spare PC or we should send a thin client.</p>
+          </li>
+          <li class="step">
+            <span class="step-n">Step 03</span>
+            <h3>A dedicated workstation on the office network</h3>
+            <p>Spare PC or thin client: power and network. Never the front desk. We remote into that machine only.</p>
+          </li>
+          <li class="step">
+            <span class="step-n">Step 04</span>
+            <h3>Practice software access</h3>
+            <p>A login with the rights we need so we can work claims and verifications in your system.</p>
+          </li>
+          <li class="step">
+            <span class="step-n">Step 05</span>
+            <h3>We start the work</h3>
+            <p>Insurance verification and/or open AR and claim follow-up, depending on what you asked for.</p>
+          </li>
+        </ol>
+
+        <aside class="need-on-site live-support" aria-labelledby="live-support-title">
+          <h3 id="live-support-title">After go-live</h3>
+          <p>The front desk has a US-based person on chat or phone in real time. Questions do not wait in a queue.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section id="request" aria-labelledby="start-title">
+      <div class="wrap get-started">
+        <p class="kicker">Request</p>
+        <h2 class="section-title" id="start-title">Send the onboarding request</h2>
+        <p class="section-lead">Four short screens about the practice. We follow up within one business day at the email and phone you give.</p>
+
+        <div class="form-shell" id="onboard">
+          <div class="progress" role="tablist" aria-label="Onboarding steps">
+            <button type="button" data-goto="1" aria-current="step">1 Practice</button>
+            <button type="button" data-goto="2">2 What you need</button>
+            <button type="button" data-goto="3">3 How you heard</button>
+            <button type="button" data-goto="4">4 Confirm</button>
+          </div>
+
+          <form id="onboard-form" novalidate>
+            <div class="hp" aria-hidden="true">
+              <label for="website">Website</label>
+              <input id="website" type="text" name="_honey" tabindex="-1" autocomplete="off">
+            </div>
+
+            <div class="panel active" data-step="1">
+              <h3 tabindex="-1">Practice basics</h3>
+              <p class="hint">Who you are and how we reach the person who can authorize the work.</p>
+              <div class="fields">
+                <div class="field full">
+                  <label for="practiceName">Practice name <span class="req">*</span></label>
+                  <input id="practiceName" name="practiceName" type="text" autocomplete="organization" required>
+                </div>
+                <div class="field">
+                  <label for="city">City <span class="req">*</span></label>
+                  <input id="city" name="city" type="text" autocomplete="address-level2" required>
+                </div>
+                <div class="field">
+                  <label for="state">State <span class="req">*</span></label>
+                  <input id="state" name="state" type="text" maxlength="20" autocomplete="address-level1" required>
+                </div>
+                <div class="field">
+                  <label for="providers">Number of providers <span class="req">*</span></label>
+                  <input id="providers" name="providers" type="number" min="1" max="50" required>
+                </div>
+                <div class="field">
+                  <label for="contactName">Your name <span class="req">*</span></label>
+                  <input id="contactName" name="contactName" type="text" autocomplete="name" required>
+                </div>
+                <div class="field">
+                  <label for="email">Email <span class="req">*</span></label>
+                  <input id="email" name="email" type="email" autocomplete="email" required>
+                </div>
+                <div class="field">
+                  <label for="phone">Phone <span class="req">*</span></label>
+                  <input id="phone" name="phone" type="tel" autocomplete="tel" required>
+                </div>
+              </div>
+              <p class="err" data-error="1" hidden></p>
+              <div class="form-nav">
+                <span></span>
+                <button class="btn btn-primary" type="button" data-next>Continue</button>
+              </div>
+            </div>
+
+            <div class="panel" data-step="2">
+              <h3 tabindex="-1">What they need</h3>
+              <p class="hint">Check every service you want us to pick up. Then tell us how we should get onto a dedicated workstation.</p>
+              <div class="checks">
+                <label class="check"><input type="checkbox" name="need" value="Insurance verification"> <span>Insurance verification before treatment</span></label>
+                <label class="check"><input type="checkbox" name="need" value="AR / collections"> <span>AR / collections on unpaid balances</span></label>
+                <label class="check"><input type="checkbox" name="need" value="Claim follow-up &amp; appeals"> <span>Claim follow-up and appeals</span></label>
+                <label class="check"><input type="checkbox" name="need" value="All of the above" id="need-all"> <span>All of the above</span></label>
+              </div>
+
+              <div class="setup-block">
+                <h4>Setup — so we can remote in</h4>
+                <div class="fields">
+                  <div class="field">
+                    <label for="pms">Practice management software <span class="req">*</span></label>
+                    <select id="pms" name="pms" required>
+                      <option value="">Choose one</option>
+                      <option value="Dentrix">Dentrix</option>
+                      <option value="Eaglesoft">Eaglesoft</option>
+                      <option value="Open Dental">Open Dental</option>
+                      <option value="SoftDent">SoftDent</option>
+                      <option value="Other">Other</option>
+                    </select>
+                  </div>
+                  <div class="field">
+                    <label for="workstation">Dedicated workstation <span class="req">*</span></label>
+                    <select id="workstation" name="workstation" required>
+                      <option value="">Choose one</option>
+                      <option value="We have a spare PC">We have a spare PC</option>
+                      <option value="Send us a thin client">Send us a thin client</option>
+                      <option value="Not sure, let's talk">Not sure, let’s talk</option>
+                    </select>
+                  </div>
+                  <div class="field">
+                    <label for="itName">IT contact name (optional)</label>
+                    <input id="itName" name="itName" type="text" autocomplete="name">
+                  </div>
+                  <div class="field">
+                    <label for="itPhone">IT contact phone (optional)</label>
+                    <input id="itPhone" name="itPhone" type="tel" autocomplete="tel">
+                  </div>
+                </div>
+              </div>
+              <p class="err" data-error="2" hidden></p>
+              <div class="form-nav">
+                <button class="btn btn-ghost" type="button" data-back>Back</button>
+                <button class="btn btn-primary" type="button" data-next>Continue</button>
+              </div>
+            </div>
+
+            <div class="panel" data-step="3">
+              <h3 tabindex="-1">How you heard about us</h3>
+              <p class="hint">If an equipment rep handed you a card, put their name below so we can thank them.</p>
+              <div class="fields">
+                <div class="field full">
+                  <label for="heard">Source <span class="req">*</span></label>
+                  <select id="heard" name="heard" required>
+                    <option value="">Choose one</option>
+                    <option value="Equipment rep">Equipment rep</option>
+                    <option value="Colleague">Colleague</option>
+                    <option value="Other">Other</option>
+                  </select>
+                </div>
+                <div class="field full">
+                  <label for="repName">Rep name (optional)</label>
+                  <input id="repName" name="repName" type="text" placeholder="If a rep introduced you">
+                </div>
+              </div>
+              <p class="err" data-error="3" hidden></p>
+              <div class="form-nav">
+                <button class="btn btn-ghost" type="button" data-back>Back</button>
+                <button class="btn btn-primary" type="button" data-next>Review</button>
+              </div>
+            </div>
+
+            <div class="panel" data-step="4">
+              <h3 tabindex="-1">Confirm and send</h3>
+              <p class="hint">Glance over this. Then submit the request. We follow up within one business day.</p>
+              <div class="summary" id="summary"></div>
+              <p class="err" data-error="4" hidden></p>
+              <div class="form-nav">
+                <button class="btn btn-ghost" type="button" data-back>Back</button>
+                <button class="btn btn-primary" type="submit">Submit request</button>
+              </div>
+            </div>
+          </form>
+
+          <div class="success" id="success" role="status">
+            <h3>We got it</h3>
+            <p>Thank you. Someone from <span data-brand>Elevate Revenue</span> will follow up within one business day at the email and phone you listed. You can close this page.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap foot">
+      <div>
+        <a class="wordmark" href="index.html">
+          <img class="wordmark-img" src="assets/brand/elevate-revenue-wordmark.svg" width="200" height="76" alt="Elevate Revenue">
+        </a>
+        <div class="parent-lockup">
+          <span>A service from Elevate Practices</span>
+          <a data-parent-url href="https://elevatepractices.com">
+            <img class="parent-logo" src="assets/brand/new-elevate-logo.png" alt="Elevate Practices">
+          </a>
+        </div>
+      </div>
+      <div>
+        <p><a data-brand-email href="mailto:info@elevatepractices.com">info@elevatepractices.com</a><br>
+        <a data-brand-phone href="tel:+14356809777">(435) 680-9777</a><br>
+        <span data-brand-address>37 W 1070 S, St. George, UT 84770</span></p>
+        <p class="fine">We use the information you send only to reply about onboarding. No mailing lists, no sale of practice data. Privacy policy to come.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/brand.js"></script>
+  <script src="js/site.js"></script>
+</body>
+</html>

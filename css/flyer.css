@@ -1,0 +1,288 @@
+/* Print + screen styles for letter flyer and rack cards */
+:root {
+  --ink: #111111;
+  --charcoal: #3c3c3c;
+  --paper: #ffffff;
+  --wash: #f6f6f7;
+  --orange: #f58220;
+  --blue: #0072ce;
+  --cyan: #00a3e0;
+  --black: #000000;
+  --display: "Montserrat", "Helvetica Neue", Arial, sans-serif;
+  --sans: "Source Sans 3", "Helvetica Neue", system-ui, sans-serif;
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  font-family: var(--sans);
+  color: var(--ink);
+  background: #d8d8dc;
+}
+
+.screen-bar {
+  max-width: 8.5in;
+  margin: 16px auto;
+  padding: 0 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  font-size: 0.9rem;
+}
+.screen-bar a { color: var(--blue); }
+.screen-bar button {
+  background: var(--orange);
+  color: var(--black);
+  border: 0;
+  padding: 8px 14px;
+  font: 700 0.85rem var(--display);
+  border-radius: 4px;
+  cursor: pointer;
+}
+.hint { color: #4a4a4a; }
+
+.sheet {
+  width: 8.5in;
+  min-height: 11in;
+  margin: 16px auto 28px;
+  background: var(--paper);
+  color: var(--ink);
+  padding: 0.5in 0.58in 0.48in;
+  box-shadow: 0 12px 40px rgba(0,0,0,0.12);
+  position: relative;
+  page-break-after: always;
+  break-after: page;
+}
+.sheet:last-of-type { page-break-after: auto; }
+
+.letter-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  border-bottom: 2px solid var(--ink);
+  padding-bottom: 14px;
+  margin-bottom: 20px;
+}
+.wordmark {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  color: inherit;
+}
+.wordmark img,
+.wordmark-img {
+  height: 56px;
+  width: auto;
+  display: block;
+}
+.kicker {
+  font-family: var(--display);
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--orange);
+  margin: 0 0 8px;
+}
+h1 {
+  font-family: var(--display);
+  font-weight: 800;
+  font-size: 2.15rem;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  margin: 0 0 12px;
+  max-width: 18ch;
+}
+.offer {
+  font-size: 1.02rem;
+  max-width: 48ch;
+  margin: 0 0 22px;
+  color: var(--charcoal);
+}
+.setup-line {
+  margin: 0 0 22px;
+  padding: 10px 12px;
+  background: var(--wash);
+  border-left: 3px solid var(--blue);
+  font-size: 0.92rem;
+  color: var(--ink);
+  max-width: 52ch;
+}
+
+.cols {
+  display: grid;
+  grid-template-columns: 1.3fr 0.9fr;
+  gap: 28px;
+}
+.bullets { list-style: none; padding: 0; margin: 0 0 22px; }
+.bullets li {
+  padding: 10px 0 10px 18px;
+  border-top: 1px solid rgba(0,0,0,0.1);
+  position: relative;
+}
+.bullets li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 18px;
+  width: 8px;
+  height: 8px;
+  background: var(--orange);
+}
+.bullets strong { display: block; font-family: var(--display); font-size: 1.02rem; font-weight: 750; }
+.bullets span { color: var(--charcoal); font-size: 0.9rem; }
+
+.mini-steps { counter-reset: s; margin: 0; padding: 0; list-style: none; }
+.mini-steps li {
+  counter-increment: s;
+  display: grid;
+  grid-template-columns: 28px 1fr;
+  gap: 10px;
+  margin-bottom: 12px;
+  font-size: 0.94rem;
+}
+.mini-steps li::before {
+  content: counter(s);
+  font-family: var(--display);
+  font-size: 0.72rem;
+  font-weight: 800;
+  width: 28px;
+  height: 28px;
+  border: 1.5px solid var(--orange);
+  color: var(--ink);
+  display: grid;
+  place-items: center;
+}
+
+.aside {
+  background: var(--wash);
+  color: var(--ink);
+  border: 1px solid rgba(0,0,0,0.12);
+  padding: 16px 16px 14px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  min-height: 100%;
+}
+.aside img { width: 168px; height: 168px; background: var(--paper); padding: 8px; border: 1px solid rgba(0,0,0,0.08); }
+.aside .url {
+  font-family: var(--display);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  margin: 10px 0 8px;
+}
+.aside p { margin: 0; font-size: 0.86rem; color: var(--charcoal); }
+
+.intro {
+  margin-top: 22px;
+  border: 1.5px dashed rgba(0,0,0,0.28);
+  padding: 14px 16px 22px;
+  min-height: 74px;
+}
+.intro label {
+  font-family: var(--display);
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--blue);
+}
+.intro .line {
+  margin-top: 18px;
+  border-bottom: 1px solid rgba(0,0,0,0.4);
+  height: 22px;
+}
+
+.letter-foot {
+  position: absolute;
+  left: 0.58in;
+  right: 0.58in;
+  bottom: 0.38in;
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 0.72rem;
+  color: #4a4a4a;
+  border-top: 1px solid rgba(0,0,0,0.14);
+  padding-top: 10px;
+}
+
+/* Rack cards — two 4x9 cards on a letter sheet */
+.rack-sheet {
+  width: 8.5in;
+  min-height: 11in;
+  margin: 16px auto 40px;
+  background: #cfcfd4;
+  padding: 0.5in 0.25in;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 0.2in;
+  box-shadow: 0 12px 40px rgba(0,0,0,0.12);
+}
+.rack {
+  width: 4in;
+  height: 9in;
+  background: var(--paper);
+  padding: 0.28in 0.24in 0.24in;
+  display: flex;
+  flex-direction: column;
+  outline: 1px dashed rgba(0,0,0,0.25);
+}
+.rack .wordmark-img { height: 46px; }
+.rack h1 {
+  font-size: 1.42rem;
+  margin: 10px 0 8px;
+}
+.rack .offer { font-size: 0.86rem; margin-bottom: 10px; }
+.rack .setup-line { font-size: 0.78rem; margin-bottom: 8px; padding: 8px 10px; }
+.support-line {
+  margin: 0 0 12px;
+  font-size: 0.92rem;
+  font-weight: 650;
+  color: var(--ink);
+  max-width: 48ch;
+}
+.rack .support-line {
+  font-size: 0.78rem;
+  margin-bottom: 10px;
+  padding: 0 0 0 2px;
+}
+.rack .bullets li { padding: 7px 0 7px 14px; }
+.rack .bullets li::before { top: 13px; width: 6px; height: 6px; }
+.rack .bullets strong { font-size: 0.92rem; }
+.rack .bullets span { font-size: 0.76rem; }
+.rack .qr-row {
+  margin-top: auto;
+  display: grid;
+  grid-template-columns: 96px 1fr;
+  gap: 10px;
+  align-items: center;
+  background: var(--wash);
+  color: var(--ink);
+  border: 1px solid rgba(0,0,0,0.12);
+  padding: 10px;
+}
+.rack .qr-row img { width: 96px; height: 96px; background: var(--paper); padding: 4px; }
+.rack .qr-row .url { font-family: var(--display); font-size: 0.6rem; font-weight: 700; }
+.rack .intro { margin-top: 10px; min-height: 58px; padding: 10px; }
+
+@media print {
+  .screen-bar { display: none !important; }
+  body { background: white; }
+  .sheet, .rack-sheet {
+    margin: 0;
+    box-shadow: none;
+    page-break-after: always;
+    break-after: page;
+  }
+  .rack-sheet { background: white; }
+  .sheet:last-of-type, .rack-sheet:last-of-type {
+    page-break-after: auto;
+    break-after: auto;
+  }
+  @page { size: letter; margin: 0; }
+}

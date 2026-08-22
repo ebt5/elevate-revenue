@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 551 210" role="img" aria-labelledby="title desc">
+  <title id="title">Elevate Revenue</title>
+  <desc id="desc">Elevate Revenue wordmark. Bold ELEVATE lockup with interlocking orange V and blue A forming an upward peak; REVENUE in wide-tracked light caps underneath.</desc>
+  <defs>
+    <linearGradient id="vGrad" x1="228.16" y1="16" x2="266.15999999999997" y2="130" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F58220"/>
+      <stop offset="100%" stop-color="#FFB81C"/>
+    </linearGradient>
+    <linearGradient id="aGrad" x1="306.15999999999997" y1="16" x2="388.15999999999997" y2="130" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0072CE"/>
+      <stop offset="70%" stop-color="#00A3E0"/>
+      <stop offset="100%" stop-color="#00B4E6"/>
+    </linearGradient>
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400&amp;display=swap");
+      .sub {
+        fill: #B8B8B8;
+        font-family: Montserrat, "Helvetica Neue", Arial, sans-serif;
+        font-weight: 300;
+        font-size: 26px;
+        letter-spacing: 0.38em;
+      }
+    </style>
+  </defs>
+  <polygon fill="#3C3C3C" points="24.00,42.00 78.56,42.00 78.56,58.50 40.50,58.50 40.50,77.75 69.76,77.75 69.76,94.25 40.50,94.25 40.50,113.50 78.56,113.50 78.56,130.00 24.00,130.00"/>
+  <polygon fill="#3C3C3C" points="91.56,42.00 108.06,42.00 108.06,113.50 142.60,113.50 142.60,130.00 91.56,130.00"/>
+  <polygon fill="#3C3C3C" points="155.60,42.00 210.16,42.00 210.16,58.50 172.10,58.50 172.10,77.75 201.36,77.75 201.36,94.25 172.10,94.25 172.10,113.50 210.16,113.50 210.16,130.00 155.60,130.00"/>
+  <polygon fill="#3C3C3C" points="403.16,42.00 463.00,42.00 463.00,58.50 441.33,58.50 441.33,130.00 424.83,130.00 424.83,58.50 403.16,58.50"/>
+  <polygon fill="#3C3C3C" points="476.00,42.00 530.56,42.00 530.56,58.50 492.50,58.50 492.50,77.75 521.76,77.75 521.76,94.25 492.50,94.25 492.50,113.50 530.56,113.50 530.56,130.00 476.00,130.00"/>
+  <g fill="none" stroke-width="18.5" stroke-linecap="butt" stroke-linejoin="miter">
+    <path stroke="url(#vGrad)" d="M 228.16 43.00 L 266.16 130.00 L 306.16 16.00"/>
+    <path stroke="url(#aGrad)" d="M 338.16 130.00 L 306.16 16.00 L 388.16 130.00"/>
+  </g>
+  <text class="sub" x="24" y="170" textLength="506.6" lengthAdjust="spacing">REVENUE</text>
+</svg>
